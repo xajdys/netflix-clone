@@ -1,0 +1,62 @@
+:root {
+    --btn-color: hsl(357, 92%, 47%);
+}
+
+.bebas-neue-regular {
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    font-family: "Bebas Neue";
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 30px;
+}
+
+nav img {
+    max-width: 100px;
+}
+
+.btn {
+    border: none;
+    border-radius: 3px;
+    margin-left: 10px;
+}
+
+.group select{
+    padding: 5px 15px;
+    background-color: transparent;
+    border: 1px solid gray;
+    color: white;
+    font-weight: bold;
+}
+
+select:focus {
+    outline: 1px solid white;
+    outline-offset: 3px;
+}
+
+select option {
+    color: black;
+    padding: 5px 15px;
+}
+
+.group button {
+    background-color: var(--btn-color);
+    padding: 7px 8px;
+    color: white;
+    font-weight: bold;
+}
