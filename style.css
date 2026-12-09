@@ -52,9 +52,9 @@ select option {
     padding: 5px 15px;
 }
 
-.group button {
+.group button,
+.btn {
     background-color: var(--btn-color);
-    padding: 7px 8px;
     color: white;
     font-weight: bold;
 }
@@ -112,28 +112,30 @@ main {
     margin-top: 60px;
 }
 
-.hero input {
-    padding: 10px 43px;
+.hero input,
+input {
+    padding: 20px 43px;
     background-color: transparent;
     border: 1px solid gray;
     color: white;
+    width: 35rem;
 }
 
 input:focus {
     outline-offset: 3px;
 }
 
-.hero button {
-    padding: 10px 15px;
+.redbtn {
+    padding: 22px 15px;
 }
 
-.hero button::after {
+.redbtn::after {
     content: ">";
     color: white;
     margin-left: 30px;
 }
 
-button:hover {
+.redbtn:hover {
     background-color: hsla(357, 92%, 47%, 0.779);
     cursor: pointer;
 }
@@ -174,7 +176,7 @@ article {
     width: 150px;
 }
 
-.cardbox img:hover{
+.cardbox img:hover {
     transform: scale(1.1);
     transition: transform 0.35s ease 0.3s;
 }
@@ -183,7 +185,7 @@ article {
     position: relative;
 }
 
-.cardbox div > p {
+.cardbox div>p {
     position: absolute;
     font-size: 70px;
     font-weight: 700;
@@ -198,7 +200,7 @@ article {
     margin: 3rem 1rem;
 }
 
-.gcard{
+.gcard {
     padding: 20px 98px 90px 25px;
     background: linear-gradient(to bottom right, hsl(230, 45%, 18%), hsl(256, 33%, 14%), hsl(311, 33%, 9%));
     width: 30%;
@@ -219,19 +221,19 @@ article {
     width: 70px;
 }
 
-.fcard details{
+.fcard details {
     background-color: hsl(0, 0%, 18%);
     padding: 1rem;
     margin: 20px auto;
     max-width: 1000px;
 }
 
-.fcard details:hover{
+.fcard details:hover {
     background-color: hsla(0, 1%, 35%, 0.8);
     transition: all 0.2s ease-in 0.1s;
 }
 
-summary{
+summary {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -241,10 +243,21 @@ summary span {
     font-size: 30px;
 }
 
-summary span:hover{
+summary span:hover {
     cursor: pointer;
 }
 
 .fcard p {
     margin-top: 20px;
+}
+
+#email {
+    color: white;
+    margin: 20px 20%;
+    text-align: center;
+}
+
+#email h2 {
+    font-size: small;
+    margin: 3rem 0 2rem 0;
 }
