@@ -3,9 +3,9 @@
 }
 
 .bebas-neue-regular {
-  font-family: "Bebas Neue", sans-serif;
-  font-weight: 400;
-  font-style: normal;
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 400;
+    font-style: normal;
 }
 
 * {
@@ -16,14 +16,17 @@
 
 body {
     background-color: black;
-    font-family: "Bebas Neue";
 }
+
+/* navbar */
 
 nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
     margin: 30px;
+    position: relative;
+    z-index: 2;
 }
 
 nav img {
@@ -36,7 +39,7 @@ nav img {
     margin-left: 10px;
 }
 
-.group select{
+.group select {
     padding: 5px 15px;
     background-color: transparent;
     border: 1px solid gray;
@@ -60,3 +63,103 @@ select option {
     color: white;
     font-weight: bold;
 }
+
+/* main */
+
+main {
+    position: relative;
+    margin-top: -90px;
+}
+
+.filter::before {
+    content: "";
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+/* hero */
+
+.hero {
+    position: relative;
+    color: white;
+}
+
+.h-elem {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+    padding: 200px 50px;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url(assets/images/bg.jpg);
+    background-size: cover;
+    background-position: center;
+    opacity: 0.5;
+    z-index: -1;
+}
+
+.h-elem> :nth-child(1) {
+    font-size: 32px;
+    font-weight: 700;
+}
+
+
+.h-elem p {
+    font-size: 16px;
+}
+
+.hero .group {
+    margin-top: 60px;
+}
+
+.hero input {
+    padding: 10px 43px;
+    background-color: transparent;
+    border: 1px solid gray;
+    color: white;
+}
+
+input:focus {
+    outline-offset: 3px;
+}
+
+.hero button {
+    padding: 10px 15px;
+}
+
+.hero button::after {
+    content: ">";
+    color: white;
+    margin-left: 30px;
+}
+
+button:hover {
+    background-color: hsla(357, 92%, 47%, 0.779);
+    cursor: pointer;
+}
+
+.break {
+    border-top-left-radius: 150%;
+    border-top-right-radius: 150%;
+    width: 86%;
+    border-top: 2px solid red;
+    /* border-bottom: 5px solid transparent; */
+    color: white;
+    /* height: 10px; */
+    margin: 0 auto;
+}
+
+.blue {
+    height: 30px;
+    background: radial-gradient(
+        ellipse 30% 30px at 50% 0%,
+        hsla(240, 100%, 50%, 0.4),
+        hsla(240, 100%, 50%, 0.3),
+        transparent);
+}
+
