@@ -52,7 +52,15 @@ select option {
     padding: 5px 15px;
 }
 
-
+#sign-in-btn {
+    padding: 6px 15px;
+    color: white;
+    border-radius: 5px;
+    font-weight: bold;
+    background-color: var(--btn-color);
+    border: 1px solid var(--btn-color);
+    cursor: pointer;
+}
 
 /* main */
 
@@ -114,23 +122,31 @@ input {
     border: 1px solid gray;
     color: white;
     width: 35rem;
+    border-radius: 4px;
 }
 
 input:focus {
     outline-offset: 3px;
 }
 
-.redbtn {
-    padding: 22px 15px;
+.eml-btn {
+    padding: 20px 15px;
+    background-color: var(--btn-color);
+    border: 1px solid var(--btn-color);
+    border-radius: 4px;
+    color: white;
+    margin-left: 10px;
+    font-size: 14px;
 }
 
-.redbtn::after {
+.eml-btn::after {
     content: ">";
     color: white;
     margin-left: 30px;
 }
 
-.redbtn:hover {
+.eml-btn:hover,
+#sign-in-btn:hover {
     background-color: hsla(357, 92%, 47%, 0.779);
     cursor: pointer;
 }
@@ -260,14 +276,16 @@ summary span:hover {
 footer {
     margin: 20px 20%;
     color: white;
-    
+
 }
 
-a, p, small {
+a,
+footer p,
+small {
     color: gray;
 }
 
-.flinks{
+.flinks {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     column-gap: 10rem;
@@ -279,7 +297,9 @@ a, p, small {
     margin-bottom: 20px;
 }
 
-footer select, footer p, footer small{
+footer select,
+footer p,
+footer small {
     margin: 2rem;
 }
 
