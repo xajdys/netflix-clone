@@ -261,3 +261,34 @@ summary span:hover {
     font-size: small;
     margin: 3rem 0 2rem 0;
 }
+
+footer {
+    margin: 20px 20%;
+    color: white;
+    
+}
+
+a, p, small {
+    color: gray;
+}
+
+.flinks{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 10rem;
+    margin: 3rem;
+    justify-content: center;
+}
+
+.flinks a {
+    margin-bottom: 20px;
+}
+
+footer select, footer p, footer small{
+    margin: 2rem;
+}
+
+footer small {
+    display: block;
+    margin-bottom: 10rem;
+}
