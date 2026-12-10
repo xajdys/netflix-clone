@@ -170,6 +170,9 @@ input:focus {
             transparent);
 }
 
+/* main */
+
+/* trending section*/
 article {
     color: white;
     margin: 20px 20%;
@@ -205,6 +208,7 @@ article {
     z-index: 5;
 }
 
+/* reasons section*/
 .rcard {
     display: flex;
     gap: 30px;
@@ -232,6 +236,7 @@ article {
     width: 70px;
 }
 
+/* faq section */
 .fcard details {
     background-color: hsl(0, 0%, 18%);
     padding: 1rem;
@@ -262,6 +267,7 @@ summary span:hover {
     margin-top: 20px;
 }
 
+/* email section */
 #email {
     color: white;
     margin: 20px 20%;
@@ -272,6 +278,8 @@ summary span:hover {
     font-size: small;
     margin: 3rem 0 2rem 0;
 }
+
+/* footer */
 
 footer {
     margin: 20px 20%;
