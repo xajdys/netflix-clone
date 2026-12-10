@@ -34,7 +34,7 @@ nav img {
     margin-left: 10px;
 }
 
-.group select {
+select {
     padding: 5px 15px;
     background-color: transparent;
     border: 1px solid gray;
@@ -52,12 +52,7 @@ select option {
     padding: 5px 15px;
 }
 
-.group button,
-.btn {
-    background-color: var(--btn-color);
-    color: white;
-    font-weight: bold;
-}
+
 
 /* main */
 
