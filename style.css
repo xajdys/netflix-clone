@@ -69,11 +69,6 @@ main {
     margin-top: -90px;
 }
 
-.filter::before {
-    content: "";
-    background-color: rgba(0, 0, 0, 0.5);
-}
-
 /* hero */
 
 .hero {
